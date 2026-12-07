@@ -6,6 +6,11 @@ Advent of Code
 Solved using scrappy (often unidiomatic) java. Commits may go back to try and clean up and/or generalise
 pieces of solutions as more get solved.
 
+### AI Usage
+
+I do not use AI to solve these problems. I use Advent of Code as an opportunity to practice problem-solving
+by hand, and I encourage others to do the same (but I don't judge those who choose to use it).
+
 ### Progress
 
 |                 Year                  |                            Code                             |                                                                                                                                               Progress                                                                                                                                                |
@@ -15,3 +20,4 @@ pieces of solutions as more get solved.
 | [2023](https://adventofcode.com/2023) | [Code](/src/main/java/com/github/jonnu/advent/puzzle/y2023) |  :full_moon: :full_moon: :full_moon: :full_moon: :full_moon: :full_moon: :full_moon: :full_moon: :full_moon: :full_moon: :full_moon: :new_moon: :new_moon: :full_moon: :full_moon: :full_moon: :new_moon: :full_moon: :new_moon: :full_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon:   |
 | [2024](https://adventofcode.com/2024) | [Code](/src/main/java/com/github/jonnu/advent/puzzle/y2024) |        :full_moon: :full_moon: :full_moon: :full_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon:         |
 | [2025](https://adventofcode.com/2025) | [Code](/src/main/java/com/github/jonnu/advent/puzzle/y2025) |                                                                               :full_moon: :full_moon: :full_moon: :full_moon: :full_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon:                                                                                |
+| [2026](https://adventofcode.com/2026) | [Code](/src/main/java/com/github/jonnu/advent/puzzle/y2026) | :full_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon: :new_moon:|
