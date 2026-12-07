@@ -7,8 +7,13 @@ import lombok.SneakyThrows;
 
 import javax.inject.Inject;
 import java.io.BufferedReader;
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.stream.IntStream;
 
 @AllArgsConstructor(onConstructor = @__(@Inject))
 public class Puzzle2 implements Puzzle {
@@ -33,11 +38,7 @@ public class Puzzle2 implements Puzzle {
             while (!complete) {
                 char next = input[position];
                 Pair<Character> key = new Pair<>(current, next);
-                MEMO.computeIfAbsent(key, pair -> {
-                    int delta = CYCLE.indexOf(pair.right()) - CYCLE.indexOf(pair.left());
-                    return CYCLE.indexOf(pair.right()) <= CYCLE.indexOf(pair.left()) ? CYCLE.length() - Math.abs(delta) : delta;
-                });
-
+                MEMO.computeIfAbsent(key, pair -> distance(pair.left(), pair.right()));
                 distance += MEMO.get(key);
                 position++;
                 current = next;
@@ -48,9 +49,31 @@ public class Puzzle2 implements Puzzle {
             }
 
             System.out.println("Distance travelled: " + distance);
+
+            // part 2.
+            int max = 0;
+            List<Character> candidates = new ArrayList<>(IntStream.range(0, input.length)
+                    .mapToObj(x -> input[x])
+                    .toList());
+
+            final AtomicInteger next = new AtomicInteger('r');
+            char[] program = new char[input.length];
+            while (!candidates.isEmpty()) {
+                candidates.sort(Comparator.comparingInt(c -> -distance((char) next.get(), c)));
+                char best = candidates.removeFirst();
+                program[input.length - candidates.size() - 1] = best;
+                max += distance((char) next.get(), best);
+                next.set(best);
+            }
+
+            System.out.println("Maximum distance travelled: " + max + " with " + new String(program));
         }
+    }
+
+    private static int distance(char first, char second) {
+        int delta = CYCLE.indexOf(second) - CYCLE.indexOf(first);
+        return CYCLE.indexOf(second) <= CYCLE.indexOf(first) ? CYCLE.length() - Math.abs(delta) : delta;
     }
 
     record Pair<T>(T left, T right) {}
 }
-
