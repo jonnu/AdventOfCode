@@ -6,7 +6,7 @@ import com.google.common.primitives.Ints;
 import lombok.AllArgsConstructor;
 import lombok.SneakyThrows;
 
-import javax.inject.Inject;
+import jakarta.inject.Inject;
 import java.io.BufferedReader;
 import java.util.Arrays;
 import java.util.HashMap;

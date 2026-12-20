@@ -1,7 +1,7 @@
 package com.github.jonnu.advent.puzzle.y2022;
 
 import java.io.BufferedReader;
-import javax.inject.Inject;
+import jakarta.inject.Inject;
 
 import com.github.jonnu.advent.common.ResourceReader;
 import com.github.jonnu.advent.puzzle.Puzzle;

@@ -4,7 +4,7 @@ import java.io.BufferedReader;
 import java.util.HashSet;
 import java.util.Set;
 import java.util.stream.IntStream;
-import javax.inject.Inject;
+import jakarta.inject.Inject;
 
 import com.github.jonnu.advent.common.ResourceReader;
 import com.github.jonnu.advent.common.geometry.Direction;

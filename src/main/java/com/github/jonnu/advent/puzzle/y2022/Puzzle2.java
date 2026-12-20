@@ -3,7 +3,7 @@ package com.github.jonnu.advent.puzzle.y2022;
 import java.io.BufferedReader;
 import java.util.HashMap;
 import java.util.Map;
-import javax.inject.Inject;
+import jakarta.inject.Inject;
 
 import com.github.jonnu.advent.common.ResourceReader;
 import com.github.jonnu.advent.puzzle.Puzzle;

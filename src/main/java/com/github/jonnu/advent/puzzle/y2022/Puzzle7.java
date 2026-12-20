@@ -9,8 +9,8 @@ import lombok.Getter;
 import lombok.SneakyThrows;
 import lombok.ToString;
 
-import javax.annotation.Nullable;
-import javax.inject.Inject;
+import org.jspecify.annotations.Nullable;
+import jakarta.inject.Inject;
 import java.io.BufferedReader;
 import java.util.ArrayList;
 import java.util.Comparator;

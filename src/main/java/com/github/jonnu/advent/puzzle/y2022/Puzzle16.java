@@ -7,7 +7,7 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.SneakyThrows;
 
-import javax.inject.Inject;
+import jakarta.inject.Inject;
 import java.io.BufferedReader;
 import java.util.ArrayList;
 import java.util.Arrays;

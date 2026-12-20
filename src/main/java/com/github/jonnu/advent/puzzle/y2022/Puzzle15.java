@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 import lombok.SneakyThrows;
 import lombok.Value;
 
-import javax.inject.Inject;
+import jakarta.inject.Inject;
 import java.io.BufferedReader;
 import java.util.ArrayList;
 import java.util.Collection;

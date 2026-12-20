@@ -9,7 +9,7 @@ import lombok.Getter;
 import lombok.SneakyThrows;
 import lombok.Value;
 
-import javax.inject.Inject;
+import jakarta.inject.Inject;
 import java.io.BufferedReader;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
